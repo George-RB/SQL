@@ -16,3 +16,7 @@ SELECT COUNT(*)
 FROM dwarves;
 
 -- должно быть 0
+
+SHOW DATABASES;
+USE mysql;
+show mysql;
